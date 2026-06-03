@@ -1,0 +1,61 @@
+1.string[start:stop] stop 索引是不包含的
+注意：中间是冒号：
+my_str = 'Hello world'
+print(my_str[1:4]) # ell
+
+
+----------
+2.间隔提取字符
+my_str = 'Hello world'
+print(my_str[0:11:2])  # Hlowrd 每两个字符提取一个
+
+  反转字符
+my_str = 'Hello world'
+print(my_str[::-1]) # dlrow olleH
+
+------------
+3.字符串方法
+my_str = 'hello world'
+//大写
+uppercase_my_str = my_str.upper()
+print(uppercase_my_str)  # HELLO WORLD
+
+//小写
+lowercase_my_str = my_str.lower()
+print(lowercase_my_str)  # hello world
+
+//删除空白
+my_str = '  hello world  '
+
+trimmed_my_str = my_str.strip()
+print(trimmed_my_str)  # "hello world"
+
+//替换
+my_str = 'hello world'
+
+replaced_my_str = my_str.replace('hello', 'hi')
+print(replaced_my_str)  # hi world
+
+//将字串按指定的分隔符拆分成字串列表
+my_str = 'hello world'
+
+split_words = my_str.split()
+print(split_words)  # ['hello', 'world']
+
+//将可迭代对象的元素用分隔符连接成一个字串
+my_list = ['hello', 'world']
+
+joined_my_str = ' '.join(my_list)
+print(joined_my_str)  # hello world
+
+//find(substring)：返回 substring 第一次出现的索引，如果未找到则返回 -1。
+my_str = 'hello world'
+
+world_index = my_str.find('world')
+print(world_index)  # 6
+
+//count(substring)：返回子字串在字串中出现的次数。
+my_str = 'hello world'
+
+o_count = my_str.count('o')
+print(o_count)  # 2
